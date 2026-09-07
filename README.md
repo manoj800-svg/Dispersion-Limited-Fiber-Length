@@ -38,5 +38,11 @@ Using the chromatic dispersion factor equation, determine the dispersion of the 
 1550 nm and set the fiber dispersion parameter accordingly. 
 Using the equations above, determine the dispersion-limited fiber length. 
 <img width="1262" height="1044" alt="image" src="https://github.com/user-attachments/assets/e0b20ca6-42b4-4f1b-ac9a-e4f931a85001" />
+# Graph
+<img width="1600" height="856" alt="image" src="https://github.com/user-attachments/assets/9ffba952-3c40-493a-9e41-ce0d9d46f18d" />
+
 # Tabulation
+<img width="916" height="1468" alt="WhatsApp Image 2026-09-07 at 11 45 28 AM" src="https://github.com/user-attachments/assets/5c330ec0-552c-4c92-a107-7799164063ec" />
+
 # Result
+The dispersion limited fiber length for the given optical communication system was found to be approximately 10km.Hence the system operated successfully within the dispersion limit.
